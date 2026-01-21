@@ -1,0 +1,1 @@
+{"version":3,"file":"letter-validator.js","sourceRoot":"","sources":["../../multifile-namespace/letter-validator.ts"],"names":[],"mappings":";AAAA,oCAAoC;;AAEpC,IAAU,UAAU,CAMnB;AAND,WAAU,UAAU;IAChB,MAAa,eAAe;QACxB,OAAO,CAAC,KAAY;YAChB,OAAO,aAAa,CAAC,IAAI,CAAC,KAAK,CAAC,CAAC;QACrC,CAAC;KACJ;IAJY,0BAAe,kBAI3B,CAAA;AACL,CAAC,EANS,UAAU,KAAV,UAAU,QAMnB"}
